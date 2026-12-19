@@ -42,6 +42,23 @@ This reads the saved data in `data/team_140` and writes the PDF reports to `outp
 
 More detail is in the `guides` folder.
 
+## Running it for another team
+
+The folder names use MLB's team number: `140` is the Texas Rangers. To see the number for every team, run:
+
+```
+python3 attendance.py teams
+```
+
+Then download and run any team by its number. For example, with a team number of 141:
+
+```
+python3 attendance.py fetch --team 141
+python3 attendance.py run --team 141
+```
+
+The data and reports for that team are saved in their own `team_141` folders. Each team also needs its own promotions file, since MLB's data doesn't say which nights had promotions.
+
 ## What is in this folder
 
 - `attendance.py` is the program you run.
